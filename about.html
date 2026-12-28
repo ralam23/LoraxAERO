@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | The Lorax's GTI airflow study</title>
+<meta name="description" content="Why this airflow study of a real Mk8 Golf GTI exists: a friend's car, a hobby project and a test of what AI can do with CFD.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/site.css?v=e0b47bd9d1">
+<script>fetch('v.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{const k='seen '+location.pathname;if(v&&v!='e0b47bd9d1'&&sessionStorage[k]!=v){sessionStorage[k]=v;location.reload()}}).catch(()=>{})</script></head>
+<body class="p-about">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="bar"><a class="name" href="index.html">The Lorax's GTI airflow study</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="method.html">Method</a><a href="explorer.html">3D Explorer</a><a href="results.html">Results</a><a href="about.html" aria-current=page>About</a></nav></header>
+<main id="main">
+<section class="wrap abt"><h1>About this project</h1>
+<div class="abt2"><div><p class="big">This is a personal hobby project. It started with a real car that belonged to a friend.</p>
+<p>We always talked about running a CFD study on it. CFD normally takes specialist software, a lot of learning and a lot of computer time, so it stayed an idea. AI made it approachable, and that is how we got here.</p></div>
+<img src="img/real-front.webp" alt="The real car: a silver Mk8 GTI with a vented hood, parked at night" width="1200" height="600"></div>
+<h2>What we wanted to find out</h2>
+<div class="asks">
+<div><h3>Can AI do CFD?</h3><p>An AI model, Claude, prepared the car model, built the meshes, ran the solver, worked out the results and wrote the report and this website. A person chose the car, the parts and the studies, and checked the work along the way. Mistakes made on the way are listed in the report with their fixes.</p></div>
+<div><h3>Are the results valid?</h3><p>The key car was solved again on finer and coarser meshes and with a second turbulence model, and other speeds are solved instead of assumed. Large effects can be told apart from small ones that are not proven. <a href="results.html#meaning">What the results mean</a></p></div>
+<div><h3>Can anyone follow it?</h3><p>CFD results are often hard to read. The aim here is plain English first, with every number, setting and equation still there for anyone who wants them. <a href="method.html">How it was solved</a></p></div>
+<div><h3>Can home computers share the work?</h3><p>Trying out compute nodes was a long-standing wish. This study was a good reason: many separate runs that several computers can solve side by side. Runs that have not started are moved between them, so none sits idle while another still has a long list.</p></div></div>
+<h2>Using what is here</h2><p>The project is non-commercial. The website and results are shared openly for learning and enjoyment, and the solving was done with OpenFOAM, which is open source. Nothing here is for sale. Please do not use the numbers to design, buy or approve real parts, or to judge what is safe on the road.</p></section>
+</main>
+<footer><div class="wrap"><p>A non-commercial project made for learning and enjoyment, solved with OpenFOAM. Not affiliated with Volkswagen, Kunos Simulazioni, Aerofabb or the OpenFOAM project.</p><p><a class="lk" href="report.pdf?v=e0b47bd9d1">Read the full report (PDF)</a></p><p id="foot"></p></div></footer>
+<dialog id="dl" aria-label="Enlarged picture"><img alt=""><button>Close</button></dialog>
+<div class="tip" id="ftip" hidden></div>
+<noscript><p style="padding:24px">This page needs JavaScript to draw the car and the charts.</p></noscript>
+<script type="module" src="js/app.js?v=e0b47bd9d1"></script>
+</body>
+</html>
